@@ -13,7 +13,7 @@ Includes can be made by putting the filename enclosed by three at signs (`@@@`) 
 Here is a short explanation of what does what:
 * `src/main.php`: IFM class, core of the IFM
 * `src/ifm.js`: IFM client application, written in JS
-* `src/ifmzip.php`: zip class used by the IFM
+* `src/ifmarchive.php`: archive class used by the IFM
 * `src/style.css`: some custom css
 * `src/includes/*`: external sources like bootstrap etc.
 * `src/templates/*`: HTML templates
