@@ -10,7 +10,7 @@ Currently there are three supported authentication sources:
 
 ### inline
 * syntax: `inline;<USERNAME>:<PASSWORDHASH>`
-* `<PASSWORDHASH>` has to be a htpasswd compatible hash
+* `<PASSWORDHASH>` has to be a htpasswd compatible hash. You can generate it via the [htpasswd](https://httpd.apache.org/docs/current/programs/htpasswd.html) utility.
 
 ### file
 * syntax: `file;<PATH_TO_FILE>`
