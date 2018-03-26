@@ -1,4 +1,4 @@
 * [[Home]]
 * [[Configuration]]
-  * [[Authentication]]
+* [[Authentication]]
 * [[Contributing]]
