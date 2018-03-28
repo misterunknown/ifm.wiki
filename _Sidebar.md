@@ -1,4 +1,5 @@
 * [[Home]]
 * [[Configuration]]
-* [[Authentication]]
+  * [[Authentication]]
 * [[Contributing]]
+* [[CLI, Automatization and Cronjobs]]
