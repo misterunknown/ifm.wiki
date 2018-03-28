@@ -3,3 +3,4 @@
   * [[Authentication]]
 * [[Contributing]]
 * [[CLI, Automatization and Cronjobs]]
+* [[Syntax highlighting and other Ace features]]
