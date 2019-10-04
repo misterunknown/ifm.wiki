@@ -28,7 +28,7 @@ Here is a short explanation of what does what:
 ## example
 After you checked out the IFM, you can compile the script like this:
 ```
-./compiler.php --languages=en,de
+./compiler.php --language=en,de
 ```
 
 ## advanced topics
