@@ -13,8 +13,8 @@ SetEnv IFM_AUTH_SOURCE "file;/var/www/.htpasswd"
 ```
 If you are using PHP-FPM then you can set them directly in the pool configuration:
 ```php
-env[IFM_API_EDIT] = 0
-env[IFM_GUI_SHOWHTDOCS] = 0
+env[IFM_EDIT] = 0
+env[IFM_SHOWHTDOCS] = 0
 env[IFM_FORBIDDENCHARS] = "$:/&?'*"
 ```
 If you use docker, you can set them like this:
@@ -32,24 +32,24 @@ The IFM offers the following configuration options. The names depend on wheather
 | `root_public_url` | IFM_ROOT_PUBLIC_URL | If you set a custom `root_dir`, the IFM cannot be sure if it is publicly available. Therefore it has a "proxy" API, which allows you to get the files anyway. However, if you don't want that, e.g. because you want to share links with people who are not allowed to access the IFM, and there **is** a way to publicly request these files, you can set a custom URL. This can be either relative (if it starts with a slash), or absolute (if it starts with `http`). So, if you set the `root_public_url` to `/www`, the IFM builds the link with `window.location.origin`, your custom `root_public_url` part and the actual file (http://example.org/www/actual_file). If the first character is not a slash, IFM treats the URL as absolute, and simply adds the actual file name (http://other_subdomain.example.org/actual_file).
 | `tmp_dir` | IFM_TMP_DIR | Sets a custom temporary directory. This is used to save temporary zip files when you download an entire directory. Make sure the PHP user has write permissions there. |
 | `timezone` | IFM_TIMEZONE | Sets a custom timezone (for supported timezones see [this page](https://www.php.net/manual/de/timezones.php)). |
-| `ajaxrequest` | IFM_API_AJAXREQUEST | Controls if the user is allowed to perform an ajax request. This was primarily used to debug the IFM in the development process and I didn't remove it since it's quite useful in some cases. |
-| `chmod` | IFM_API_CHMOD | Controls if the user is allowed to change permissions of files and directories. |
-| `copymove` | IFM_API_COPYMOVE | Controls if the user is allowed to copy or move files and directories. |
-| `createdir` | IFM_API_CREATEDIR | Controls if the user is allowed to create directories |
-| `createfile` | IFM_API_CREATEFILE | Controls if the user is allowed to create files. |
-| `edit` | IFM_API_EDIT | Controls if the user is allowed to edit files. I'm not sure if it makes any sense that creating files and editing files are two separate permissions, but I never changed that. |
-| `delete` | IFM_API_DELETE | Controls if the user is allowed to delete files and directories |
-| `download` | IFM_API_DOWNLOAD | Controls if the user is allowed to download files. |
-| `extract` | IFM_API_EXTRACT | Controls if the user is allowed to extract zip files. |
-| `upload` | IFM_API_UPLOAD | Controls if the user is allowed to upload files. |
-| `remoteupload` | IFM_API_REMOTEUPLOAD | Controls if the user is allowed to upload files remotely via an URL. |
-| `rename` | IFM_API_RENAME | Controls if the user is allowed to rename files and directories. |
-| `zipnload` | IFM_API_ZIPNLOAD | Controls if the user is allowed to download directories as zip files. |
-| `showlastmodified` | IFM_GUI_SHOWLASTMODIFIED | Show the last modified column |
-| `showfilesize` | IFM_GUI_SHOWFILESIZE | Show the filesize |
-| `showowner` | IFM_GUI_SHOWOWNER | Show the owner (*nix only) |
-| `showgroup` | IFM_GUI_SHOWGROUP | Show the group (*nix only) |
-| `showpermissions` | IFM_GUI_SHOWPERMISSIONS | Show the permissions |
-| `showhtdocs` | IFM_GUI_SHOWHTDOCS | Show files starting with `.ht`. Notice: If you disable this, the user is also not allowed to edit or create such files. |
-| `showhiddenfiles` | IFM_GUI_SHOWHIDDENFILES | Show hidden files. Notice: If you disable this, the user is also not allowed to edit or create such files. |
-| `showpath` | IFM_GUI_SHOWPATH | Shows the absolute path to the `root_dir` |
+| `ajaxrequest` | IFM_AJAXREQUEST | Controls if the user is allowed to perform an ajax request. This was primarily used to debug the IFM in the development process and I didn't remove it since it's quite useful in some cases. |
+| `chmod` | IFM_CHMOD | Controls if the user is allowed to change permissions of files and directories. |
+| `copymove` | IFM_COPYMOVE | Controls if the user is allowed to copy or move files and directories. |
+| `createdir` | IFM_CREATEDIR | Controls if the user is allowed to create directories |
+| `createfile` | IFM_CREATEFILE | Controls if the user is allowed to create files. |
+| `edit` | IFM_EDIT | Controls if the user is allowed to edit files. I'm not sure if it makes any sense that creating files and editing files are two separate permissions, but I never changed that. |
+| `delete` | IFM_DELETE | Controls if the user is allowed to delete files and directories |
+| `download` | IFM_DOWNLOAD | Controls if the user is allowed to download files. |
+| `extract` | IFM_EXTRACT | Controls if the user is allowed to extract zip files. |
+| `upload` | IFM_UPLOAD | Controls if the user is allowed to upload files. |
+| `remoteupload` | IFM_REMOTEUPLOAD | Controls if the user is allowed to upload files remotely via an URL. |
+| `rename` | IFM_RENAME | Controls if the user is allowed to rename files and directories. |
+| `zipnload` | IFM_ZIPNLOAD | Controls if the user is allowed to download directories as zip files. |
+| `showlastmodified` | IFM_SHOWLASTMODIFIED | Show the last modified column |
+| `showfilesize` | IFM_SHOWFILESIZE | Show the filesize |
+| `showowner` | IFM_SHOWOWNER | Show the owner (*nix only) |
+| `showgroup` | IFM_SHOWGROUP | Show the group (*nix only) |
+| `showpermissions` | IFM_SHOWPERMISSIONS | Show the permissions |
+| `showhtdocs` | IFM_SHOWHTDOCS | Show files starting with `.ht`. Notice: If you disable this, the user is also not allowed to edit or create such files. |
+| `showhiddenfiles` | IFM_SHOWHIDDENFILES | Show hidden files. Notice: If you disable this, the user is also not allowed to edit or create such files. |
+| `showpath` | IFM_SHOWPATH | Shows the absolute path to the `root_dir` |
